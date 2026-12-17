@@ -3,6 +3,11 @@
 *Working notes on where the future seems headed, and where it ought to go.*  
 *Field reports from a possible future.*
 
+## December 2026
+
+- [Human in the Loop? Put AI in the Loop Instead](ai_in_the_loop.md)  
+  Instead of asking people to review finished AI decisions, put AI inside a process people run, where it can surface evidence before they decide.
+
 ## November 2026
 
 - [The Scientists Who Teach the Machines What to Wonder](scientists_who_teach_machines.md)  
