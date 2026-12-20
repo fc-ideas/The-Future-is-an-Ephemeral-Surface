@@ -5,6 +5,9 @@
 
 ## December 2026
 
+- [The University Is Due for a Radical Reinvention](the_university.md)  
+  In the age of AI, universities should assess students with and without intelligent tools, make creation part of education, and measure success by their contributions to society.
+
 - [Human in the Loop? Put AI in the Loop Instead](ai_in_the_loop.md)  
   Instead of asking people to review finished AI decisions, put AI inside a process people run, where it can surface evidence before they decide.
 
